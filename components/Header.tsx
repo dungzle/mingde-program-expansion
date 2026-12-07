@@ -10,6 +10,7 @@ interface NavLink {
   label: string;
   id: string;
   href?: string;
+  submenu?: Array<{ label: string; href: string }>;
 }
 
 const NAV_LINKS: NavLink[] = [
@@ -26,17 +27,23 @@ const NAV_LINKS: NavLink[] = [
   {
     label: "Program",
     id: "program",
-    href: "/program",
+    submenu: [
+      { label: "Overview", href: "/program/overview" },
+      { label: "Sponsorship & Budget", href: "/program/budget-summary" },
+      { label: "Itinerary & Transit", href: "/program/itinerary" },
+      { label: "Student Life", href: "/program/student-life" },
+    ],
   },
   {
-    label: "Student Life",
-    id: "student-life",
-    href: "/student-life",
+    label: "FAQs",
+    id: "faqs",
+    href: "/faqs",
   },
 ];
 
 export default function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [openSubmenu, setOpenSubmenu] = useState<string | null>("program");
 
   const handleLogoClick = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -71,17 +78,37 @@ export default function Header() {
 
         <nav className="hidden md:flex gap-8 text-sm font-medium">
           {NAV_LINKS.map((item) => (
-            <a
-              key={item.id}
-              href={item.href}
-              className="text-white hover:text-brand-gold transition"
-            >
-              {item.label}
-            </a>
+            <div key={item.id} className="relative group">
+              {item.href ? (
+                <a
+                  href={item.href}
+                  className="text-white hover:text-brand-gold transition py-2 inline-block"
+                >
+                  {item.label}
+                </a>
+              ) : (
+                <span className="text-white hover:text-brand-gold transition py-2 inline-block cursor-pointer">
+                  {item.label}
+                </span>
+              )}
+              {item.submenu && (
+                <div className="absolute left-0 mt-0 w-48 bg-brand-dark border border-brand-gold rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 py-2">
+                  {item.submenu.map((subitem) => (
+                    <a
+                      key={subitem.href}
+                      href={subitem.href}
+                      className="block px-4 py-2 text-white text-sm hover:bg-brand-gold/10 hover:text-brand-gold transition"
+                    >
+                      {subitem.label}
+                    </a>
+                  ))}
+                </div>
+              )}
+            </div>
           ))}
         </nav>
         <div className="hidden md:block shrink-0">
-          <CTAButton href="/contact">Apply Now</CTAButton>
+          <CTAButton href="/contact">Contact & Next Steps</CTAButton>
         </div>
 
         <button
@@ -133,17 +160,40 @@ export default function Header() {
       >
         <div className="px-6 py-4 flex flex-col gap-4">
           {NAV_LINKS.map((item) => (
-            <a
-              key={item.id}
-              href={item.href}
-              onClick={handleNavClick}
-              className="text-white text-sm font-medium hover:text-brand-gold transition"
-            >
-              {item.label}
-            </a>
+            <div key={item.id}>
+              <div className="flex items-center justify-between">
+                {item.href ? (
+                  <a
+                    href={item.href}
+                    onClick={handleNavClick}
+                    className="text-white text-sm font-medium hover:text-brand-gold transition"
+                  >
+                    {item.label}
+                  </a>
+                ) : (
+                  <span className="text-white text-sm font-medium">
+                    {item.label}
+                  </span>
+                )}
+              </div>
+              {item.submenu && (
+                <div className="mt-2 ml-4 flex flex-col gap-2">
+                  {item.submenu.map((subitem) => (
+                    <a
+                      key={subitem.href}
+                      href={subitem.href}
+                      onClick={handleNavClick}
+                      className="text-white text-sm hover:text-brand-gold transition py-1"
+                    >
+                      {subitem.label}
+                    </a>
+                  ))}
+                </div>
+              )}
+            </div>
           ))}
           <div className="pt-2">
-            <CTAButton href="/contact">Apply Now</CTAButton>
+            <CTAButton href="/contact">Contact & Next Steps</CTAButton>
           </div>
         </div>
       </div>
