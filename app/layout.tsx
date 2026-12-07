@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 
 export const metadata: Metadata = {
-  title: "Mingde Program Expansion",
+  title: "Mingde International Program",
   description: "Canada–China High School Exchange Program",
 };
 

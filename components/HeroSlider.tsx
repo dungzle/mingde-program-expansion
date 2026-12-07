@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 
 const SLIDES = [
   {
-    src: "/student-exchange.webp",
+    src: "/mingde-international-2009.jpeg",
     alt: "Canadian and Chinese high school students participating in a student exchange program",
     headline: "Learn Beyond Borders",
     subline: "A structured student exchange between Canada and China",
@@ -33,8 +33,8 @@ const SLIDES = [
     position: "center 55%",
   },
   {
-    src: "/uvic.webp",
-    alt: "University of Victoria campus representing global education pathways",
+    src: "/mingde-school.jpeg",
+    alt: "Mingde highschool campus",
     headline: "A Pathway to the World",
     subline: "Connecting secondary education with global opportunities",
     position: "center 50%",
