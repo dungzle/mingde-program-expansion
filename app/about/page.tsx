@@ -264,7 +264,7 @@ export default function AboutPage() {
               href="/contact"
               className="inline-flex items-center justify-center rounded-lg border border-white px-8 py-3 text-white font-semibold hover:bg-white hover:text-brand-dark transition"
             >
-              Contact Us
+              Contact Us & Next Steps
             </Link>
           </div>
         </div>

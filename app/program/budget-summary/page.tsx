@@ -137,12 +137,12 @@ export default function BudgetSummaryPage() {
       <section className="bg-brand-goldLight mt-12">
         <div className="max-w-5xl mx-auto px-6 py-16 text-center">
           <h2 className="text-2xl font-semibold mb-4">
-            Interested in Sponsoring or Applying?
+            Ready to Learn More?
           </h2>
 
           <p className="text-brand-muted mb-8 mx-auto max-w-xl">
-            Learn more about how you can support this life-changing educational
-            experience.
+            Explore our program itinerary and get in touch with us for more
+            information.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

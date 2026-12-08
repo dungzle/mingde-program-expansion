@@ -265,8 +265,8 @@ export default function OverviewPage() {
           <h2 className="text-2xl font-semibold mb-4">Ready to Learn More?</h2>
 
           <p className="text-brand-muted mb-8 mx-auto max-w-xl">
-            Explore the budget details, itinerary, and answer to common
-            questions about the program.
+            Explore the detailed itinerary, and answer to common questions about
+            the program.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -278,11 +278,11 @@ export default function OverviewPage() {
             </Link>
 
             <Link
-              href="/program/budget-summary"
+              href="/faqs"
               className="inline-flex items-center justify-center rounded-lg border-2 border-brand-dark
                          px-8 py-3 text-brand-dark font-medium hover:bg-white transition"
             >
-              View Sponsorship & Budget
+              View FAQs
             </Link>
           </div>
         </div>

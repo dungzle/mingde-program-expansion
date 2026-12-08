@@ -21,7 +21,7 @@ export default function ContactPage() {
       {/* Key Dates Banner */}
       <section className="bg-brand-gold/10 border-b border-brand-gold/20">
         <div className="max-w-6xl mx-auto px-5 sm:px-6 py-6">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
             <div className="text-center">
               <p className="text-xs uppercase tracking-wide text-brand-dark font-semibold mb-1">
                 Info Session 1
@@ -30,7 +30,7 @@ export default function ContactPage() {
                 Dec 13, 2026
               </p>
             </div>
-            <div className="text-center border-t md:border-t-0 border-brand-gold/20 pt-4 md:pt-0">
+            <div className="text-center">
               <p className="text-xs uppercase tracking-wide text-brand-dark font-semibold mb-1">
                 Info Session 2
               </p>
@@ -38,7 +38,7 @@ export default function ContactPage() {
                 Jan 10, 2027
               </p>
             </div>
-            <div className="text-center border-t md:border-t-0 border-brand-gold/20 pt-4 md:pt-0">
+            <div className="text-center">
               <p className="text-xs uppercase tracking-wide text-brand-dark font-semibold mb-1">
                 Payment Deadline
               </p>
@@ -46,7 +46,7 @@ export default function ContactPage() {
                 Jan 3, 2027
               </p>
             </div>
-            <div className="text-center border-t md:border-t-0 border-brand-gold/20 pt-4 md:pt-0">
+            <div className="text-center">
               <p className="text-xs uppercase tracking-wide text-brand-dark font-semibold mb-1">
                 Departure
               </p>
@@ -296,7 +296,7 @@ export default function ContactPage() {
               className="inline-flex items-center justify-center rounded-lg bg-brand-gold
                          px-8 py-3 text-white font-medium hover:opacity-90 transition"
             >
-              Explore FAQs
+              View FAQs
             </Link>
 
             <Link

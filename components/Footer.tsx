@@ -134,7 +134,7 @@ export default function Footer() {
       {/* Bottom bar */}
       <div className="border-t border-brand-border/20">
         <div className="max-w-7xl mx-auto px-6 py-6 text-xs text-brand-muted flex flex-col gap-2 sm:flex-row sm:justify-between sm:items-center">
-          <p>© 2024 Mingde School. All rights reserved.</p>
+          <p>© 2026 Mingde School. All rights reserved.</p>
           <p>For informational purposes only.</p>
         </div>
       </div>
