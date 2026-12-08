@@ -132,12 +132,12 @@ export default function HomePage() {
                 {
                   title: "Program Overview",
                   href: "/program/overview",
-                  desc: "Changsha and Shanghai itinerary, daily activities, and cultural experiences.",
+                  desc: "Changsha and Shanghai daily activities, and cultural experiences.",
                 },
                 {
                   title: "Student Life",
                   href: "/program/student-life",
-                  desc: "Daily routines, student pairing, accommodation, and supervision.",
+                  desc: "Accommodation and supervision.",
                 },
                 {
                   title: "Itinerary",
@@ -170,16 +170,18 @@ export default function HomePage() {
         {/* Support Structure */}
         <section className="max-w-6xl mx-auto px-6 py-14">
           <h2 className="text-xl md:text-2xl font-semibold text-center mb-6">
-            A Student Exchange, Thoughtfully Structured
+            Educational Philosophy & Vision
           </h2>
 
           <p className="text-center text-sm text-brand-muted max-w-2xl mx-auto mb-10">
-            The Mingde exchange is designed to give students meaningful academic
-            and cultural exposure while ensuring they feel supported, confident,
-            and safe throughout their time at Mingde School.
+            The initiative emphasizes structure, mutual respect, discipline,
+            personal responsibility, and developing a global perspective beyond
+            the classroom. It is tailored for students interested in leadership,
+            entrepreneurship, international relations, business, education, and
+            global affairs.
           </p>
 
-          <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-6 text-center">
+          <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
             {[
               {
                 title: "Cultural Experience",

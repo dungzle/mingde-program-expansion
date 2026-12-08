@@ -31,7 +31,7 @@ export default function StudentLifePage() {
           <div className="grid md:grid-cols-2 gap-8 mb-8">
             {/* Changsha */}
             <div className="border border-brand-border rounded-xl p-6">
-              <h4 className="font-semibold text-brand-dark text-lg mb-4">
+              <h4 className="font-semibold text-brand-dark text-lg px-4">
                 Changsha
               </h4>
               <div className="bg-brand-light rounded-lg p-4">
@@ -44,11 +44,11 @@ export default function StudentLifePage() {
 
             {/* Shanghai */}
             <div className="border border-brand-border rounded-xl p-6">
-              <h4 className="font-semibold text-brand-dark text-lg mb-4">
+              <h4 className="font-semibold text-brand-dark text-lg px-4">
                 Shanghai
               </h4>
-              <div className="bg-brand-light rounded-lg p-4">
-                <p className="text-brand-dark">
+              <div className="bg-brand-light rounded-lg p-4 pb-0">
+                <p className="text-brand-dark pb-0">
                   Twin-share hotel accommodation (standard 2-bed room layout).
                 </p>
               </div>
@@ -56,11 +56,11 @@ export default function StudentLifePage() {
           </div>
 
           {/* Supervision Model */}
-          <div className="bg-white border border-brand-blue border-opacity-30 rounded-xl p-6">
-            <h4 className="font-semibold text-brand-dark text-lg mb-4">
+          <div className="border border-brand-border rounded-xl p-6">
+            <h4 className="font-semibold text-brand-dark text-lg px-4">
               Supervision Model
             </h4>
-            <p className="text-brand-dark mb-4">
+            <p className="text-brand-dark p-4 pb-2">
               Professional chaperones funded by Mingde oversee all transit and
               scheduled program elements, operating alongside Mingde
               International Department teachers and bilingual staff.
@@ -77,10 +77,10 @@ export default function StudentLifePage() {
           <div className="space-y-6">
             {/* Homestay & Integration */}
             <div className="border border-brand-border rounded-xl p-6">
-              <h4 className="font-semibold text-brand-dark text-lg mb-4">
+              <h4 className="font-semibold text-brand-dark text-lg px-4">
                 Homestay & Integration
               </h4>
-              <p className="text-brand-dark">
+              <p className="text-brand-dark p-4 pb-2">
                 Shared daily routines with Changsha families, direct
                 peer-pairing with Mingde High School students, joint educational
                 workshops, athletic matches, and structured cultural exchanges.
@@ -89,10 +89,10 @@ export default function StudentLifePage() {
 
             {/* Group Management */}
             <div className="border border-brand-border rounded-xl p-6">
-              <h4 className="font-semibold text-brand-dark text-lg mb-4">
+              <h4 className="font-semibold text-brand-dark text-lg px-4">
                 Group Management
               </h4>
-              <p className="text-brand-dark">
+              <p className="text-brand-dark p-4 pb-2">
                 Balanced itinerary combining educational activities, group
                 sightseeing, and supervised free movement.
               </p>

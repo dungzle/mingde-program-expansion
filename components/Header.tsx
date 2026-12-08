@@ -192,7 +192,7 @@ export default function Header() {
               )}
             </div>
           ))}
-          <div className="pt-2">
+          <div className="pt-2" onClick={handleNavClick}>
             <CTAButton href="/contact">Contact & Next Steps</CTAButton>
           </div>
         </div>

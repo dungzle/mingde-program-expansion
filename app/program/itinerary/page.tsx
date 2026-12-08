@@ -344,7 +344,7 @@ export default function TravelTimelinePage() {
               className="inline-flex items-center justify-center rounded-lg border-2 border-brand-dark
                          px-8 py-3 text-brand-dark font-medium hover:bg-white transition"
             >
-              Contact Us
+              Contact Us & Next Steps
             </Link>
           </div>
         </div>
